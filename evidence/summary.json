@@ -1,0 +1,41 @@
+{
+  "archive_csv_count": 5,
+  "all_export_rows": 287555,
+  "matching_rows": 17224,
+  "duplicate_matching_transactions": 0,
+  "missing_obligations": 0,
+  "unique_matching_transactions": 17224,
+  "net_action_obligations_usd": "593697877.63",
+  "by_fiscal_year": {
+    "2020": {
+      "transactions": 4204,
+      "distinct_awards_within_year": 4051,
+      "negative_obligation_transactions": 110,
+      "net_action_obligations_usd": "74433534.34"
+    },
+    "2021": {
+      "transactions": 4085,
+      "distinct_awards_within_year": 3867,
+      "negative_obligation_transactions": 137,
+      "net_action_obligations_usd": "59445084.14"
+    },
+    "2022": {
+      "transactions": 3187,
+      "distinct_awards_within_year": 2993,
+      "negative_obligation_transactions": 118,
+      "net_action_obligations_usd": "270473849.66"
+    },
+    "2023": {
+      "transactions": 2951,
+      "distinct_awards_within_year": 2812,
+      "negative_obligation_transactions": 93,
+      "net_action_obligations_usd": "93815745.01"
+    },
+    "2024": {
+      "transactions": 2797,
+      "distinct_awards_within_year": 2668,
+      "negative_obligation_transactions": 66,
+      "net_action_obligations_usd": "95529664.48"
+    }
+  }
+}

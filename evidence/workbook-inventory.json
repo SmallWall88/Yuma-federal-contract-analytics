@@ -1,0 +1,25 @@
+{
+  "source": "CIS-260BI Final Assignment/Final Assignment.pbix",
+  "pages": [
+    {
+      "name": "Title Page",
+      "visual_count": 1
+    },
+    {
+      "name": "Vendor Profile",
+      "visual_count": 8
+    },
+    {
+      "name": "Overview",
+      "visual_count": 7
+    },
+    {
+      "name": "Contracting & Inclusion",
+      "visual_count": 8
+    },
+    {
+      "name": "Slicers",
+      "visual_count": 2
+    }
+  ]
+}
